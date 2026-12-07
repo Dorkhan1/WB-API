@@ -1,6 +1,6 @@
 # Приоритетные артикулы (supplierArticle), по одному на строку
-MYK-101-black
-MYK-205-beige
-MYK-310-red
-MYK-412-white
-MYK-518-pink
+ART-101-black
+ART-205-beige
+ART-310-red
+ART-412-white
+ART-518-pink
